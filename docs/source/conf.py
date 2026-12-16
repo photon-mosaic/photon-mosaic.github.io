@@ -54,6 +54,12 @@ html_theme_options = {
             "icon": "fa-solid fa-diagram-project",
             "type": "fontawesome",
         },
+        {
+            "name": "fiber-mosaic (GitHub)",
+            "url": "https://github.com/photon-mosaic/fiber-mosaic",
+            "icon": "fa-solid fa-wave-square",
+            "type": "fontawesome",
+        },
     ],
     "logo": {
         "text": project,
